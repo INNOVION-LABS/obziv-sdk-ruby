@@ -8,7 +8,7 @@ require "ipaddr"
 require "time"
 
 module Obziv
-  VERSION = "0.1.0"
+  VERSION = "0.1.1"
   DEFAULT_INGEST_URL = "https://ingest.obziv.com"
   DEFAULT_IGNORE_PATHS = %w[/health /health/ /healthz /healthz/ /ready /ready/ /livez /livez/ /metrics /metrics/].freeze
   SENSITIVE_KEYS = %w[

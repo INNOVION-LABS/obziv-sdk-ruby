@@ -1,6 +1,6 @@
 Gem::Specification.new do |spec|
   spec.name          = "obziv"
-  spec.version       = "0.1.0"
+  spec.version       = "0.1.1"
   spec.authors       = ["Obziv"]
   spec.email         = ["dev@obziv.com"]
   spec.summary       = "Official Ruby & Rails SDK for Obziv observability, distributed tracing, and AI monitoring"
